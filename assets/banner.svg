@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Ayush Negi - Computer Science Student, Aspiring Data Analyst with AI and Data Scientist">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Ayush Negi - Computer Science Student, Aspiring Data Analyst with AI and Software Developer">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#071B34"/>
@@ -89,7 +89,7 @@
       <rect x="0" y="106" width="84" height="4" rx="2" fill="#22D3EE"/>
 
       <!-- Subtitle -->
-      <text x="0" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="500" fill="#D4ECF7">Aspiring Data Analyst with AI  &amp;  Data Scientist</text>
+      <text x="0" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="500" fill="#D4ECF7">Aspiring Data Analyst with AI  &amp;  Software Developer</text>
 
       <!-- Supporting line -->
       <text x="0" y="168" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="15.5" fill="#90B8D0">Computer Science Undergraduate at Chandigarh University  •  Open to Remote &amp; On-site Roles</text>
