@@ -27,16 +27,13 @@ I'm **Ayush Negi**, a **B.E. Computer Science** undergraduate at **Chandigarh Un
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-### 📂 Selected Projects
+### 📂 Featured Project
 
 <p align="center">
-  <img src="./assets/projects-showcase.svg" alt="Selected Projects: Public Health Data Analysis and Prediction, and Flappy Bird Game" width="100%" />
+  <a href="https://github.com/Ayush05885/flappy-bird-pygame"><img src="./assets/projects-showcase.svg" alt="Flappy Bird Game — Python and Pygame" width="100%" /></a>
 </p>
 
-- **Public Health Data Analysis & Prediction** *(Individual Project · Python, Pandas, Matplotlib)* — Independently designed and built an exploratory data analysis system to clean, transform, and visualize public health datasets for actionable, data-driven decision-making.
-- **Flappy Bird Game** *(Group Project · Python, Pygame)* — Collaborated in a team to implement core game mechanics including gravity, collision detection, and score tracking.
-
-<sub>Source repositories and project walkthroughs coming soon.</sub>
+- **[Flappy Bird Game](https://github.com/Ayush05885/flappy-bird-pygame)** *(Python, Pygame, pytest)* — 2D Flappy Bird game with decoupled physics, circle-vs-rect collision detection, parallax scrolling, procedural WAV audio, high-score JSON persistence, pause/mute controls, and 15 passing unit tests (`ruff` and `mypy --strict` clean).
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
