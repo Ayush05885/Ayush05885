@@ -3,9 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayush-negi-aab3ba290">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" />
-  </a>
+  <a href="https://www.linkedin.com/in/ayush-negi-aab3ba290"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Location-India-0E2F52?style=for-the-badge" alt="Location: India" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-00A8B5?style=for-the-badge" alt="Open to Opportunities" />
 </p>
