@@ -4,49 +4,43 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ayush-negi-aab3ba290"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Location-India-0E2F52?style=for-the-badge" alt="Location: India" />
+  <img src="https://img.shields.io/badge/India-B.E.%20CSE%20'27-0E2F52?style=for-the-badge" alt="Location: India, B.E. CSE 2027" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-00A8B5?style=for-the-badge" alt="Open to Opportunities" />
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ### 👋 About Me
 
-I'm **Ayush Negi**, a **Bachelor of Engineering (B.E.) in Computer Science** undergraduate at **Chandigarh University, India** (expected graduation: **July 2027**).
+I'm **Ayush Negi**, a **B.E. Computer Science** undergraduate at **Chandigarh University, India** *(expected July 2027)*. I enjoy turning raw datasets into clear, actionable insights using **Python**, **SQL**, and exploratory data analysis — and I'm building toward entry-level roles in data analytics and software engineering.
 
-I enjoy turning raw datasets into clear, actionable insights using **Python**, **SQL**, and exploratory data analysis — and I'm focused on building a career across data and software engineering.
+| | |
+|---|---|
+| 🎯 **Target Roles** | Data Analyst with AI · Junior Data Analyst · Software Developer / Engineer |
+| 🌍 **Work Preferences** | Remote *(immediate availability)* · Open to **Bengaluru** & **Delhi NCR** *(5–7 days)* |
+| 🧭 **Core Focus** | Exploratory Data Analysis · Data Cleaning · Python & SQL Workflows |
+| ✅ **Work Authorization** | Authorized to work in India |
 
-- 🎯 **Target Roles:** Data Analyst with AI · Junior Data Analyst · Software Developer / Engineer
-- 🌍 **Work Preferences:** Primarily Remote (immediately available) · Open to **Bengaluru** & **Delhi NCR**
-- 🧭 **Focus Areas:** Exploratory Data Analysis, Data Cleaning, Python & SQL Workflows
-- 🎓 **Education:** B.E. in Computer Science — **Chandigarh University, India** *(Expected Jul 2027)*
-- ✅ **Work Authorization:** Authorized to work in India
-
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ### 📂 Selected Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📊 Public Health Data Analysis &amp; Prediction</h4>
-      <p><em>Individual Project · Python, Pandas, Matplotlib</em></p>
-      <ul>
-        <li>Independently designed and built an exploratory data analysis system to process public health datasets.</li>
-        <li>Cleaned, transformed, and visualized key health trends to derive actionable insights for data-driven decision-making.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎮 Flappy Bird Game</h4>
-      <p><em>Group Project · Python, Pygame</em></p>
-      <ul>
-        <li>Collaborated in a team to implement core game mechanics including gravity, collision detection, and score tracking using Python and Pygame.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/projects-showcase.svg" alt="Selected Projects: Public Health Data Analysis and Prediction, and Flappy Bird Game" width="100%" />
+</p>
 
----
+- **Public Health Data Analysis & Prediction** *(Individual Project · Python, Pandas, Matplotlib)* — Independently designed and built an exploratory data analysis system to clean, transform, and visualize public health datasets for actionable, data-driven decision-making.
+- **Flappy Bird Game** *(Group Project · Python, Pygame)* — Collaborated in a team to implement core game mechanics including gravity, collision detection, and score tracking.
+
+<sub>Source repositories and project walkthroughs coming soon.</sub>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ### 🛠️ Technical Stack
 
@@ -84,15 +78,19 @@ I enjoy turning raw datasets into clear, actionable insights using **Python**, *
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ### 🏆 Certifications
 
 - **Databases and SQL for Data Science with Python (With Honors)** — IBM & Coursera
 - **Design Thinking** — Coursera
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ### 🤝 Let's Connect
 
-Interested in collaborating on data projects, internships, or entry-level **Data Analyst / Software Engineering** roles? Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/ayush-negi-aab3ba290).
+Interested in collaborating on data projects, internships, or entry-level **Data Analyst / Software Engineering** roles? Reach out on [LinkedIn](https://www.linkedin.com/in/ayush-negi-aab3ba290).
