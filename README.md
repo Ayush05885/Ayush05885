@@ -33,7 +33,7 @@ I'm **Ayush Negi**, a **B.E. Computer Science** undergraduate at **Chandigarh Un
   <a href="https://github.com/Ayush05885/flappy-bird-pygame"><img src="./assets/projects-showcase.svg" alt="Flappy Bird Game — Python and Pygame" width="100%" /></a>
 </p>
 
-- **[Flappy Bird Game](https://github.com/Ayush05885/flappy-bird-pygame)** — **[Play Live Demo →](https://ayush05885.github.io/flappy-bird-pygame/)** *(Python, Pygame, pygbag, pytest)* — 2D Flappy Bird game with decoupled physics, circle-vs-rect collision detection, parallax scrolling, procedural PCM audio, high-score JSON persistence, pause/mute controls, and 15 passing unit tests (`ruff` and `mypy --strict` clean), compiled to WebAssembly for browser play on GitHub Pages.
+- **[Flappy Bird Game](https://github.com/Ayush05885/flappy-bird-pygame)** — **[Play Live Demo →](https://flappy-bird-pygame.vercel.app/)** *(Python, Pygame, pygbag, pytest)* — 2D Flappy Bird game with decoupled physics, circle-vs-rect collision detection, parallax scrolling, procedural PCM audio, high-score JSON persistence, pause/mute controls, and 15 passing unit tests (`ruff` and `mypy --strict` clean), compiled to WebAssembly for browser play on Vercel.
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
