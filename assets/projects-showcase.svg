@@ -1,89 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Selected Projects: Public Health Data Analysis and Prediction, and Flappy Bird Game">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-label="Featured Project: Flappy Bird Game built with Python and Pygame">
   <defs>
-    <linearGradient id="cardBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#071B34"/>
-      <stop offset="100%" stop-color="#0E3454"/>
-    </linearGradient>
-    <linearGradient id="cardBg2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#071B34"/>
-      <stop offset="100%" stop-color="#0D3E52"/>
+      <stop offset="55%" stop-color="#0E3454"/>
+      <stop offset="100%" stop-color="#0B475C"/>
     </linearGradient>
     <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00A8B5"/>
       <stop offset="100%" stop-color="#22D3EE"/>
     </linearGradient>
+    <radialGradient id="cardGlow" cx="88%" cy="40%" r="36%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="projClip">
+      <rect x="0" y="0" width="1200" height="236" rx="14" ry="14"/>
+    </clipPath>
   </defs>
 
-  <!-- Card 1: Public Health Data Analysis & Prediction -->
-  <g transform="translate(0, 0)">
-    <rect x="0" y="0" width="584" height="270" rx="14" fill="url(#cardBg1)" stroke="#22D3EE" stroke-opacity="0.28" stroke-width="1.2"/>
-    <rect x="24" y="0" width="160" height="4" rx="2" fill="url(#accentBar)"/>
+  <g clip-path="url(#projClip)">
+    <rect x="0" y="0" width="1200" height="236" fill="url(#cardBg)"/>
+    <rect x="0" y="0" width="1200" height="236" fill="url(#cardGlow)"/>
+    <rect x="0" y="0" width="1200" height="236" rx="14" fill="none" stroke="#22D3EE" stroke-opacity="0.28" stroke-width="2"/>
+    <rect x="32" y="0" width="220" height="4" rx="2" fill="url(#accentBar)"/>
 
     <!-- Icon badge -->
-    <rect x="28" y="28" width="44" height="44" rx="10" fill="#00A8B5" fill-opacity="0.18" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
-    <rect x="38" y="52" width="6" height="11" rx="1.5" fill="#14C8C8"/>
-    <rect x="47" y="45" width="6" height="18" rx="1.5" fill="#22D3EE"/>
-    <rect x="56" y="39" width="6" height="24" rx="1.5" fill="#5CEEFF"/>
-
-    <!-- Project type pill -->
-    <rect x="414" y="34" width="142" height="26" rx="13" fill="#00A8B5" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.42" stroke-width="1"/>
-    <text x="485" y="51" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#B8F3FA" letter-spacing="0.9">INDIVIDUAL PROJECT</text>
+    <rect x="36" y="34" width="52" height="52" rx="12" fill="#00A8B5" fill-opacity="0.18" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="46" y="51" width="32" height="18" rx="8" fill="none" stroke="#5CEEFF" stroke-width="2.2"/>
+    <line x1="54" y1="57" x2="54" y2="63" stroke="#5CEEFF" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="51" y1="60" x2="57" y2="60" stroke="#5CEEFF" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="67" cy="58" r="1.8" fill="#22D3EE"/>
+    <circle cx="71" cy="62" r="1.8" fill="#5CEEFF"/>
 
     <!-- Title & description -->
-    <text x="28" y="106" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Public Health Data Analysis &amp; Prediction</text>
-    <text x="28" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14.5" fill="#B9D5E6">Independently designed an exploratory data analysis system</text>
-    <text x="28" y="160" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14.5" fill="#B9D5E6">to clean, transform, and visualize public health datasets</text>
-    <text x="28" y="182" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14.5" fill="#B9D5E6">for actionable, data-driven insights.</text>
+    <text x="108" y="57" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">Flappy Bird Game</text>
+    <text x="108" y="81" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8EDCE6" letter-spacing="0.8">Ayush05885/flappy-bird-pygame</text>
 
-    <!-- Tech pills -->
-    <g transform="translate(28, 212)">
-      <rect x="0" y="0" width="76" height="28" rx="6" fill="#06182E" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1"/>
-      <text x="38" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8EDCE6">Python</text>
+    <!-- Status pill on right -->
+    <rect x="974" y="38" width="190" height="30" rx="15" fill="#00A8B5" fill-opacity="0.18" stroke="#22D3EE" stroke-opacity="0.48" stroke-width="1"/>
+    <text x="1069" y="57" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#B8F3FA" letter-spacing="0.9">PUBLIC REPO • OPEN</text>
 
-      <rect x="86" y="0" width="76" height="28" rx="6" fill="#06182E" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1"/>
-      <text x="124" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8EDCE6">Pandas</text>
+    <!-- Description -->
+    <text x="36" y="128" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#C7E0EE">2D Flappy Bird game in Python and Pygame with decoupled physics, circle-vs-rect collisions,</text>
+    <text x="36" y="152" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#C7E0EE">parallax scrolling, procedural sound effects, pause/mute controls, high-score JSON storage, and pytest tests.</text>
 
-      <rect x="172" y="0" width="102" height="28" rx="6" fill="#06182E" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1"/>
-      <text x="223" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8EDCE6">Matplotlib</text>
+    <!-- Tech & quality pills -->
+    <g transform="translate(36, 178)">
+      <rect x="0" y="0" width="84" height="30" rx="6" fill="#06182E" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="42" y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8EDCE6">Python</text>
 
-      <rect x="284" y="0" width="60" height="28" rx="6" fill="#00A8B5" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.40" stroke-width="1"/>
-      <text x="314" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#B8F3FA">EDA</text>
+      <rect x="96" y="0" width="84" height="30" rx="6" fill="#06182E" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="138" y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8EDCE6">Pygame</text>
+
+      <rect x="192" y="0" width="84" height="30" rx="6" fill="#06182E" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="234" y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8EDCE6">pytest</text>
+
+      <rect x="288" y="0" width="136" height="30" rx="6" fill="#00A8B5" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.40" stroke-width="1"/>
+      <text x="356" y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#B8F3FA">mypy --strict</text>
+
+      <rect x="436" y="0" width="76" height="30" rx="6" fill="#00A8B5" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.40" stroke-width="1"/>
+      <text x="474" y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#B8F3FA">ruff</text>
+
+      <rect x="524" y="0" width="112" height="30" rx="6" fill="#00A8B5" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.40" stroke-width="1"/>
+      <text x="580" y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#B8F3FA">MIT License</text>
     </g>
-  </g>
 
-  <!-- Card 2: Flappy Bird Game -->
-  <g transform="translate(616, 0)">
-    <rect x="0" y="0" width="584" height="270" rx="14" fill="url(#cardBg2)" stroke="#22D3EE" stroke-opacity="0.28" stroke-width="1.2"/>
-    <rect x="24" y="0" width="160" height="4" rx="2" fill="url(#accentBar)"/>
-
-    <!-- Icon badge (minimalist controller motif) -->
-    <rect x="28" y="28" width="44" height="44" rx="10" fill="#00A8B5" fill-opacity="0.18" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
-    <rect x="36" y="42" width="28" height="16" rx="7" fill="none" stroke="#5CEEFF" stroke-width="2"/>
-    <line x1="43" y1="47" x2="43" y2="53" stroke="#5CEEFF" stroke-width="2" stroke-linecap="round"/>
-    <line x1="40" y1="50" x2="46" y2="50" stroke="#5CEEFF" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="55" cy="48" r="1.6" fill="#22D3EE"/>
-    <circle cx="58" cy="52" r="1.6" fill="#5CEEFF"/>
-
-    <!-- Project type pill -->
-    <rect x="442" y="34" width="114" height="26" rx="13" fill="#00A8B5" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.42" stroke-width="1"/>
-    <text x="499" y="51" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#B8F3FA" letter-spacing="0.9">GROUP PROJECT</text>
-
-    <!-- Title & description -->
-    <text x="28" y="106" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Flappy Bird Game</text>
-    <text x="28" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14.5" fill="#B9D5E6">Collaborated in a team to build core game mechanics</text>
-    <text x="28" y="160" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14.5" fill="#B9D5E6">including gravity, collision detection, and score tracking</text>
-    <text x="28" y="182" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14.5" fill="#B9D5E6">using Python and Pygame.</text>
-
-    <!-- Tech pills -->
-    <g transform="translate(28, 212)">
-      <rect x="0" y="0" width="76" height="28" rx="6" fill="#06182E" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1"/>
-      <text x="38" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8EDCE6">Python</text>
-
-      <rect x="86" y="0" width="78" height="28" rx="6" fill="#06182E" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1"/>
-      <text x="125" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8EDCE6">Pygame</text>
-
-      <rect x="174" y="0" width="128" height="28" rx="6" fill="#00A8B5" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.40" stroke-width="1"/>
-      <text x="238" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#B8F3FA">Team Collaboration</text>
+    <!-- Subtle right-side decorative pipe/bird silhouette -->
+    <g transform="translate(1018, 92)" opacity="0.24">
+      <rect x="92" y="0" width="34" height="58" rx="4" fill="#22D3EE"/>
+      <rect x="86" y="48" width="46" height="14" rx="3" fill="#5CEEFF"/>
+      <rect x="92" y="114" width="34" height="38" rx="4" fill="#22D3EE"/>
+      <rect x="86" y="106" width="46" height="14" rx="3" fill="#5CEEFF"/>
+      <ellipse cx="42" cy="84" rx="16" ry="12" fill="#5CEEFF"/>
+      <polygon points="56,82 68,85 56,89" fill="#22D3EE"/>
     </g>
   </g>
 </svg>
