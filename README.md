@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Ayush Negi — Aspiring Data Analyst with AI &amp; Data Scientist" width="100%" />
+  <img src="./assets/banner.svg" alt="Ayush Negi — Aspiring Data Analyst with AI &amp; Software Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ I'm **Ayush Negi**, a **Bachelor of Engineering (B.E.) in Computer Science** und
 
 I enjoy turning raw datasets into clear, actionable insights using **Python**, **SQL**, and exploratory data analysis — and I'm focused on building a career across data and software engineering.
 
-- 🎯 **Target Roles:** Data Analyst with AI · Data Scientist · Junior Data Analyst · Software Developer / Engineer
+- 🎯 **Target Roles:** Data Analyst with AI · Junior Data Analyst · Software Developer / Engineer
 - 🌍 **Work Preferences:** Primarily Remote (immediately available) · Open to **Bengaluru** & **Delhi NCR**
 - 🧭 **Focus Areas:** Exploratory Data Analysis, Data Cleaning, Python & SQL Workflows
 - 🎓 **Education:** B.E. in Computer Science — **Chandigarh University, India** *(Expected Jul 2027)*
@@ -97,7 +97,7 @@ I enjoy turning raw datasets into clear, actionable insights using **Python**, *
 
 ### 🤝 Let's Connect
 
-Interested in collaborating on data projects, internships, or entry-level **Data Science / Data Analyst / Software Engineering** roles? Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/ayush-negi-aab3ba290).
+Interested in collaborating on data projects, internships, or entry-level **Data Analyst / Software Engineering** roles? Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/ayush-negi-aab3ba290).
 
 <p align="center">
   <img src="https://img.shields.io/badge/Thanks%20for%20visiting!-071B34?style=flat-square" alt="Thanks for visiting" />
